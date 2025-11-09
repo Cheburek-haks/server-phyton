@@ -1,0 +1,7 @@
+flask
+sqlalchemy
+requests
+flask_sqlalchemy
+pydantic
+pydantic[email]
+psycopg2
